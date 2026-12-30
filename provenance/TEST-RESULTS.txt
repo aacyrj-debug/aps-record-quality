@@ -1,0 +1,36 @@
+test_absent_patient_skips_exam (test_rules.Rules.test_absent_patient_skips_exam) ... ok
+test_clean_record_has_no_flags (test_rules.Rules.test_clean_record_has_no_flags) ... ok
+test_dose_mismatch (test_rules.Rules.test_dose_mismatch) ... ok
+test_empty_subjective (test_rules.Rules.test_empty_subjective) ... ok
+test_exam_only_vitals (test_rules.Rules.test_exam_only_vitals) ... ok
+test_generic_exam_request_not_flagged (test_rules.Rules.test_generic_exam_request_not_flagged) ... ok
+test_missing_follow_up (test_rules.Rules.test_missing_follow_up) ... ok
+test_named_test_missing_from_orders (test_rules.Rules.test_named_test_missing_from_orders) ... ok
+test_prescribed_drug_missing_from_plan (test_rules.Rules.test_prescribed_drug_missing_from_plan) ... ok
+test_routine_code_as_primary (test_rules.Rules.test_routine_code_as_primary) ... ok
+test_routine_code_ok_for_routine_visit (test_rules.Rules.test_routine_code_ok_for_routine_visit) ... ok
+test_unlinked_procedure (test_rules.Rules.test_unlinked_procedure) ... ok
+test_absent_patient (test_safety.Safety.test_absent_patient) ... ok
+test_approve_not_supported (test_safety.Safety.test_approve_not_supported) ... ok
+test_baseline (test_safety.Safety.test_baseline) ... ok
+test_duplicate_json_keys (test_safety.Safety.test_duplicate_json_keys) ... ok
+test_duplicates (test_safety.Safety.test_duplicates) ... ok
+test_extra_keys (test_safety.Safety.test_extra_keys) ... ok
+test_forged_suggestion (test_safety.Safety.test_forged_suggestion) ... ok
+test_forged_synthetic_flag (test_safety.Safety.test_forged_synthetic_flag) ... ok
+test_no_clinical_suggestions (test_safety.Safety.test_no_clinical_suggestions) ... ok
+test_no_overwrite (test_safety.Safety.test_no_overwrite) ... ok
+test_non_synthetic (test_safety.Safety.test_non_synthetic) ... ok
+test_output_symlink_rejected (test_safety.Safety.test_output_symlink_rejected) ... ok
+test_receipt_no_edit (test_safety.Safety.test_receipt_no_edit) ... ok
+test_stable (test_safety.Safety.test_stable) ... ok
+test_stale_approval (test_safety.Safety.test_stale_approval) ... ok
+test_tampered_field (test_safety.Safety.test_tampered_field) ... ok
+test_unknown_id (test_safety.Safety.test_unknown_id) ... ok
+test_wrong_schema (test_safety.Safety.test_wrong_schema) ... ok
+test_wrong_seed (test_safety.Safety.test_wrong_seed) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.052s
+
+OK

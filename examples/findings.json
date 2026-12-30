@@ -1,0 +1,226 @@
+{
+  "version": "2.0-demo",
+  "input_sha256": "ff8c6ec8b3d607729621b378a4bdcd461daca7cf2f1a1823e21bb6ee9ef19f80",
+  "seed": 2026,
+  "n": 40,
+  "encounters_checked": 40,
+  "findings": [
+    {
+      "encounter_id": "SYN-0001",
+      "criterion": "R",
+      "field": "follow_up",
+      "detail": "No follow-up or outcome recorded.",
+      "action": "manual_review_only",
+      "finding_id": "e65c61b92608830cca5201ed9f7b14e6a304f86771110d01164cac511e037188"
+    },
+    {
+      "encounter_id": "SYN-0002",
+      "criterion": "O",
+      "field": "objective",
+      "detail": "Physical exam has only vital signs or general appearance.",
+      "action": "manual_review_only",
+      "finding_id": "58b391ed3d9270c482faf899d1080fd35a70f00e3c1f2a0ccda95d1b36f66d99"
+    },
+    {
+      "encounter_id": "SYN-0003",
+      "criterion": "R",
+      "field": "follow_up",
+      "detail": "No follow-up or outcome recorded.",
+      "action": "manual_review_only",
+      "finding_id": "335780c2257b87d94cf0b335f7650bb601e6ac2abd0b2748b262f96c9b1a2d7c"
+    },
+    {
+      "encounter_id": "SYN-0005",
+      "criterion": "S",
+      "field": "subjective",
+      "detail": "Subjective is empty: reason for visit not recorded.",
+      "action": "manual_review_only",
+      "finding_id": "1dbc4f9eadb778ad2d39734737bd3ff906ce92068073db875c81f9ca26a0cc16"
+    },
+    {
+      "encounter_id": "SYN-0006",
+      "criterion": "A",
+      "field": "primary_icd",
+      "detail": "Primary ICD-10 Z00.0 is a routine/administrative code, but the assessment describes a clinical problem.",
+      "action": "manual_review_only",
+      "finding_id": "61650c27d7c4fd17f64e30b4b043e3f21ad654b1292f6c1b8276e72da4c82930"
+    },
+    {
+      "encounter_id": "SYN-0008",
+      "criterion": "A",
+      "field": "primary_icd",
+      "detail": "Primary ICD-10 Z76.0 is a routine/administrative code, but the assessment describes a clinical problem.",
+      "action": "manual_review_only",
+      "finding_id": "eed04df078a60dfee8ae8353d7cce11ac6f4fa968f8e785feb06d397ec5ef824"
+    },
+    {
+      "encounter_id": "SYN-0010",
+      "criterion": "L",
+      "field": "procedure_icd",
+      "detail": "Procedure ICD-10 R69 is unlinked or generic; encounter primary is M54.5.",
+      "action": "manual_review_only",
+      "finding_id": "cddc259051cf8ced48793f3c9ff2da921f66420e8249f6f1f4e9ee61ffded746"
+    },
+    {
+      "encounter_id": "SYN-0011",
+      "criterion": "A",
+      "field": "primary_icd",
+      "detail": "Primary ICD-10 Z76.0 is a routine/administrative code, but the assessment describes a clinical problem.",
+      "action": "manual_review_only",
+      "finding_id": "3be349a1b8611d524a7105243b2e9037438152144b5fa24939e59f47163e1905"
+    },
+    {
+      "encounter_id": "SYN-0012",
+      "criterion": "O",
+      "field": "objective",
+      "detail": "Physical exam has only vital signs or general appearance.",
+      "action": "manual_review_only",
+      "finding_id": "a02d71ae96230b2704c49babb80c280a1673b6e69b2e2a02775dcb3ebb6d33ec"
+    },
+    {
+      "encounter_id": "SYN-0014",
+      "criterion": "R",
+      "field": "follow_up",
+      "detail": "No follow-up or outcome recorded.",
+      "action": "manual_review_only",
+      "finding_id": "1c84d0a6fa02b0d7026f8bc5219db5515ef47b2e0d394de311a843af298711e9"
+    },
+    {
+      "encounter_id": "SYN-0016",
+      "criterion": "S",
+      "field": "subjective",
+      "detail": "Subjective is empty: reason for visit not recorded.",
+      "action": "manual_review_only",
+      "finding_id": "c6ba9099ebf08ee4887a1198890d47c8deb5d265a3d8da81623fd7e7a3c7043c"
+    },
+    {
+      "encounter_id": "SYN-0018",
+      "criterion": "L",
+      "field": "procedure_icd",
+      "detail": "Procedure ICD-10 R69 is unlinked or generic; encounter primary is Z34.9.",
+      "action": "manual_review_only",
+      "finding_id": "9806f2869053e2366f7c6b8206203c2eb893540efb6055ea7bd8f5ffd2583190"
+    },
+    {
+      "encounter_id": "SYN-0019",
+      "criterion": "P",
+      "field": null,
+      "detail": "Dose of 'omeprazol' in the plan text differs from the prescription (100 mg).",
+      "action": "manual_review_only",
+      "finding_id": "63c0897501c8a530ab944b79bae8761072d1d9d9a9301658d2b8060d92acbc4c"
+    },
+    {
+      "encounter_id": "SYN-0020",
+      "criterion": "O",
+      "field": "objective",
+      "detail": "Physical exam has only vital signs or general appearance.",
+      "action": "manual_review_only",
+      "finding_id": "fc9970c4ac5328b167d60d954d02c45cdbf6d525b1449c1c50cc386efeff6cdd"
+    },
+    {
+      "encounter_id": "SYN-0021",
+      "criterion": "S",
+      "field": "subjective",
+      "detail": "Subjective is empty: reason for visit not recorded.",
+      "action": "manual_review_only",
+      "finding_id": "43a50b5a94203ed28ac7c142a1895b67733e4d0112e52bb2e61bfce661be5898"
+    },
+    {
+      "encounter_id": "SYN-0022",
+      "criterion": "R",
+      "field": "follow_up",
+      "detail": "No follow-up or outcome recorded.",
+      "action": "manual_review_only",
+      "finding_id": "d2348669391e3fd5c37b86e8b6f410bfde8e304b8412ca8ffd60be32bf5f68fe"
+    },
+    {
+      "encounter_id": "SYN-0023",
+      "criterion": "P",
+      "field": null,
+      "detail": "Dose of 'omeprazol' in the plan text differs from the prescription (100 mg).",
+      "action": "manual_review_only",
+      "finding_id": "b4db82bc1769db2b34e0c0d0d1d8e82e87066bc4bb28317ae1e04f10a48ace16"
+    },
+    {
+      "encounter_id": "SYN-0025",
+      "criterion": "P",
+      "field": null,
+      "detail": "Dose of 'omeprazol' in the plan text differs from the prescription (100 mg).",
+      "action": "manual_review_only",
+      "finding_id": "c22478b4f98482897ee8c656d37858676d0e41dbd24b22c1e6100bd562ab4143"
+    },
+    {
+      "encounter_id": "SYN-0026",
+      "criterion": "L",
+      "field": "procedure_icd",
+      "detail": "Procedure ICD-10 R69 is unlinked or generic; encounter primary is Z34.9.",
+      "action": "manual_review_only",
+      "finding_id": "963278f79e163fce821ba34fb393c61dcf5ca8a113ca391d7fffa2baf78601d7"
+    },
+    {
+      "encounter_id": "SYN-0029",
+      "criterion": "A",
+      "field": "primary_icd",
+      "detail": "Primary ICD-10 Z76.0 does not appear in the written assessment.",
+      "action": "manual_review_only",
+      "finding_id": "054773130dbfc4b67bd3cc8b8778f84a9c0324f6e9c65202daf9bb8d573b35e9"
+    },
+    {
+      "encounter_id": "SYN-0030",
+      "criterion": "O",
+      "field": "objective",
+      "detail": "Physical exam has only vital signs or general appearance.",
+      "action": "manual_review_only",
+      "finding_id": "65cf50d49206aad87aba2d1f39e6e78ba90e8af8cadd5fa90cff75b472bc2edc"
+    },
+    {
+      "encounter_id": "SYN-0031",
+      "criterion": "P",
+      "field": null,
+      "detail": "Dose of 'omeprazol' in the plan text differs from the prescription (100 mg).",
+      "action": "manual_review_only",
+      "finding_id": "f0a709b5639716b4a696f9ff62999c77a327eafec29f3dd1ab7df0a7091159db"
+    },
+    {
+      "encounter_id": "SYN-0033",
+      "criterion": "R",
+      "field": "follow_up",
+      "detail": "No follow-up or outcome recorded.",
+      "action": "manual_review_only",
+      "finding_id": "49d6330ae8dfc6b01a022afc5979f641b9e6bee1f796ccf02676f8e3b2875e60"
+    },
+    {
+      "encounter_id": "SYN-0034",
+      "criterion": "L",
+      "field": "procedure_icd",
+      "detail": "Procedure ICD-10 R69 is unlinked or generic; encounter primary is K21.9.",
+      "action": "manual_review_only",
+      "finding_id": "7077852a95319fe32c2844e5aafcaba998cb2aa55db68cd213a4963a696eea17"
+    },
+    {
+      "encounter_id": "SYN-0035",
+      "criterion": "A",
+      "field": "primary_icd",
+      "detail": "Primary ICD-10 Z76.0 is a routine/administrative code, but the assessment describes a clinical problem.",
+      "action": "manual_review_only",
+      "finding_id": "5367b5cf6b5e937ca4d4fc2d62e252f86a6fe25fc8dc370e199f39f2b5135c90"
+    },
+    {
+      "encounter_id": "SYN-0039",
+      "criterion": "R",
+      "field": "follow_up",
+      "detail": "No follow-up or outcome recorded.",
+      "action": "manual_review_only",
+      "finding_id": "c54e726ffb2f0e61ed6bcedb8c3535c52d4624c55109198a7127b0970f8acf34"
+    },
+    {
+      "encounter_id": "SYN-0040",
+      "criterion": "S",
+      "field": "subjective",
+      "detail": "Subjective is empty: reason for visit not recorded.",
+      "action": "manual_review_only",
+      "finding_id": "94b6766b0adf52d2c5f6b732d12c3a8997ccd88e5ad30abc74dcbfd0662ef87a"
+    }
+  ],
+  "notice": "Synthetic demonstration only; documentation flags, no medical recommendations or automatic edits."
+}

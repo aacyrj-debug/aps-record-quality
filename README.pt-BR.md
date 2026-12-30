@@ -1,0 +1,8 @@
+# Verificação de documentação APS — demonstração sintética
+Demonstração em Python com regras textuais de documentação, sem IA, sem prontuário real, integração EHR/IPM, diagnóstico, prescrição ou alteração de registros. **Não usar clinicamente.** Demonstração independente e sintética. Baseline fornecido pelo titular e desenvolvido com auxílio do Grok Bot; versão 2 revisada e corrigida sob direção do titular, com apoio de IA. Código próprio listado em LICENSE-SCOPE.md sob MIT; sem direitos sobre sistemas de terceiros.
+
+Critérios S/O/A/P/R/L são alertas limitados: presença de subjetivo, texto de exame além de sinais vitais, código principal presente no texto e heurística restrita de rotina, padrões de medicamento/dose/pedido, retorno e divergência de vínculo. Não medem qualidade clínica e podem produzir falso alerta ou omissão. Não inferem exames realizados nem sugerem preencher exame fictício ou mudar CID. Um código escrito não garante correção.
+
+O comando check aceita somente saída exata do gerador determinístico (seed e quantidade), não confia apenas em marcação sintética. O recibo receipt verifica a versão, SHA-256 canônico do relatório, IDs estáveis e recálculo; registra revisão/dispensa/pendência de exemplo, sem assinatura autenticada. Não existe comando de aplicação. Todos os arquivos de saída são novos; não sobrescrevem os originais.
+
+Resultado histórico: 40 registros fabricados, 27 alertas; quatro mudanças de exemplo no v1 criaram duas novas divergências de vínculo, totalizando 25 na rechecagem. V2 preserva integralmente os 40 registros e reavalia os mesmos 27 alertas. O método não comprova segurança clínica nem eficácia. A execução está documentada em README.md. Não publique dados reais, nem use o código para modificar registros clínicos.
